@@ -1,0 +1,53 @@
+{
+ "shared_present": {
+  "N": 10000,
+  "indep_mean": 63.338205552301055,
+  "indep_sd": 22.22101853801595,
+  "indep_min": -19.59202807050616,
+  "indep_max": 152.57540423937053,
+  "inst_diff": 0.0,
+  "inst_viol": 9974,
+  "inst_viol_pct": 99.74,
+  "inst_lead_mean_over_viol": 63.51698014150952,
+  "inst_lead_mean_over_all": 63.3518359931416,
+  "link_ms": 3.3356075955720006,
+  "lightlink_mean": 3.3184000889549643,
+  "lightlink_sd": 0.30762670324330565,
+  "lightlink_min": -3.335607595572,
+  "lightlink_max": 3.3356075955720073
+ },
+ "noise": {
+  "earth": {
+   "label": "Earth scale\n1 km vs 3,000 km",
+   "n_per": 5000,
+   "trials": 10000,
+   "near_km": 1,
+   "far_km": 3000,
+   "near_mean": 0.02449883763664079,
+   "far_mean": 10.496834977677604,
+   "near_se": 0.8334065818781183,
+   "far_se": 0.8288710625012835,
+   "slope_per_1000km": 3.491942694245072,
+   "true_slope_per_1000km": 3.3356409519815204,
+   "t": 8.909501202128334,
+   "p": 5.126266722929837e-19,
+   "true_gap_ms": 10.00358721499258
+  },
+  "human": {
+   "label": "Room-to-room scale\n10 m vs 1 km",
+   "n_per": 5000,
+   "trials": 10000,
+   "near_km": 0.01,
+   "far_km": 1,
+   "near_mean": -0.9130606667418611,
+   "far_mean": -1.056902103112343,
+   "near_se": 0.8274821810484643,
+   "far_se": 0.8326025326573858,
+   "slope_per_1000km": -145.2943801722047,
+   "true_slope_per_1000km": 3.3356409519815204,
+   "t": -0.12253684456375369,
+   "p": 0.9024738680993036,
+   "true_gap_ms": 0.0033022845424617057
+  }
+ }
+}
