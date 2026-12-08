@@ -10,7 +10,7 @@ BG="#faf8f3"; INK="#1d1b18"; MUTE="#6b665c"; A="#2f5d8a"; B="#b4532a"; G="#3f7d5
 plt.rcParams.update({"font.family":"DejaVu Serif","font.size":13,"axes.facecolor":BG,"figure.facecolor":BG,
   "savefig.facecolor":BG,"axes.edgecolor":MUTE,"axes.labelcolor":INK,"xtick.color":MUTE,"ytick.color":MUTE,
   "text.color":INK,"axes.spines.top":False,"axes.spines.right":False})
-OUT="site/img/"
+OUT="img/"
 def save(fig,name): fig.savefig(OUT+name,dpi=170,bbox_inches="tight"); plt.close(fig)
 
 # ---------- Part 1: shared_present.py (identical logic/seed) ----------
